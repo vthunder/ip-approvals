@@ -15,5 +15,5 @@
     "Cargo.toml"
   ],
   "disclose": "rusqlite 0.32 -> 0.41.1 for the bundled SQLite fix (CVE-2026-119375); the upgrade also needed one rusqlite feature flag (fallible_uint) to keep the previous behaviour, no source changes",
-  "disclosed_in": null
+  "disclosed_in": "final summary email to Avail, 2026-11-30"
 }
