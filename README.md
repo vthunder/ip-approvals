@@ -13,19 +13,12 @@ configuration) needs no prior approval: see
 [policy/build-config.md](policy/build-config.md). Those records carry
 `"exempt": "build-config"`.
 
-The Status table below is rewritten by `.github/workflows/status.yml`
-(`scripts/status.py`) every 30 minutes and whenever a record changes.
+## Closed 2026-11-30
 
-## Status
-
-<!-- status:start -->
-| repo | stage | head | mirror checks | approval | main | deploys | advisory ignores |
-|---|---|---|---|---|---|---|---|
-| [browserid-ng](https://github.com/vthunder/browserid-ng) | ✅ merged | [`7eb32ba9`](https://github.com/vthunder/browserid-ng-staging/commit/7eb32ba9) |  | exempt build-config 2026-12-01 ([record](records/browserid-ng/2026-12-01-7eb32ba9.json)) | [`709e689a`](https://github.com/vthunder/browserid-ng/commits/main) | [6 ok, last 2026-12-01](https://github.com/vthunder/browserid-ng/actions) | next review 2026-12-15 |
-| [mingo](https://github.com/vthunder/mingo) | ✅ merged | [`65b39a1d`](https://github.com/vthunder/mingo-staging/commit/65b39a1d) |  | approved 2026-11-12 ([record](records/mingo/2026-11-08-65b39a1d.json)) | [`097e6f3c`](https://github.com/vthunder/mingo/commits/main) | [2 ok, last 2026-11-12](https://github.com/vthunder/mingo/actions) | next review 2027-02-01 |
-| [sbo](https://github.com/vthunder/sbo) | 🟢 ready to merge | [`39824de2`](https://github.com/vthunder/sbo-staging/commit/39824de2) | 4/4 green | exempt build-config 2026-12-01; WARNING: release-candidate has moved to d8a264aa ([record](records/sbo/2026-12-01-39824de2.json)) | [`eb1b73ad`](https://github.com/vthunder/sbo/commits/main) | [via mingo (pinned SBO_REV)](https://github.com/vthunder/sbo/actions) | next review 2026-12-15 |
-| [browserid-pay](https://github.com/vthunder/browserid-pay) | ✅ merged | [`af32cc4b`](https://github.com/vthunder/browserid-pay-staging/commit/af32cc4b) |  | approved 2026-11-12 ([record](records/browserid-pay/2026-11-08-af32cc4b.json)) | [`e4f99d98`](https://github.com/vthunder/browserid-pay/commits/main) | [4 ok, last 2026-11-12](https://github.com/vthunder/browserid-pay/actions) | next review 2027-02-01 |
-| [browserid-bsky](https://github.com/vthunder/browserid-bsky) | ✅ merged | [`1a1d2f32`](https://github.com/vthunder/browserid-bsky-staging/commit/1a1d2f32) |  | approved 2026-11-12 ([record](records/browserid-bsky/2026-11-08-1a1d2f32.json)) | [`85285b61`](https://github.com/vthunder/browserid-bsky/commits/main) | [1 ok, last 2026-11-12](https://github.com/vthunder/browserid-bsky/actions) | next review 2027-02-01 |
-
-Last change 2026-12-01 00:38 UTC; checked every 30 minutes by `.github/workflows/status.yml` (`scripts/status.py`).
-<!-- status:end -->
+Dan's notice period at Avail ended on 2026-11-30. Every submission above was
+approved (by email or by the build-configuration policy) and merged; the
+final summary email of 2026-11-30 disclosed the two build-configuration
+changes that went slightly beyond the confirmed categories, and Avail
+replied that everything was clear. On 2026-12-01 the `ip-approval-gate`
+workflow and branch protection were removed from all five repositories and
+this repository was archived. The records are kept as they were.
