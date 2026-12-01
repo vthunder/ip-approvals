@@ -15,7 +15,7 @@ configuration) needs no prior approval: see
 
 ## Closed 2026-11-30
 
-Dan's notice period at Avail ended on 2026-11-30. Every submission above was
+Dan's notice period at Avail ended on 2026-11-30. Every submission recorded here was
 approved (by email or by the build-configuration policy) and merged; the
 final summary email of 2026-11-30 disclosed the two build-configuration
 changes that went slightly beyond the confirmed categories, and Avail
