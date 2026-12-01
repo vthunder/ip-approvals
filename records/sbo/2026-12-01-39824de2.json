@@ -1,0 +1,14 @@
+{
+  "project": "sbo",
+  "base": "eb1b73ad20d1553b131065bbc67acc93ad57f5dd",
+  "head": "39824de2d0c2004f8bc61681cec8ee6178dd6a9f",
+  "patch_sha256": "3635d6a3456106bde6edaabd6e7957bd2057f28804a32116f52dc33d58750f5b",
+  "submitted_at": "2026-12-01T00:38:36Z",
+  "wait_days": 0,
+  "recipient": null,
+  "description": "Advisories 2026-11-23..29: url 2.5.9 (RUSTSEC-2026-0592), cookie 0.18.3 (0594), libz-sys 1.1.33 (0544); ignore hickory 0550/0551, zip 0545/0548 (sbo-zkvm only), curve25519-dalek 0620 (nightly-only backend), chrono 0543 (unmaintained), review 2026-12-15. CI runners pinned to ubuntu-24.04 (bundled rocksdb fails on 26.04).",
+  "approved_at": "2026-12-01T00:38:36Z",
+  "objection": null,
+  "exempt": "build-config",
+  "basis": "policy/build-config.md"
+}
